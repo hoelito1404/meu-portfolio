@@ -2,97 +2,74 @@
 <html lang="pt-br">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfólio de Hoelito Natividade de Lima, Analista de TI em Manaus: Redes, SQL, Python e Cibersegurança.">
 <link rel="stylesheet" href="./style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <title>Hoelito Natividade | Analista de TI</title>
 </head>
 <body>
-<div class="container">
-<div class="caixa-principal" id="home">
+<header class="topo">
+<a class="logo" href="#home">Hoelito<span>.</span></a>
 <nav>
-<h2 class="portfolio">Meu<span>Portifólio</span></h2>
-<ul>
-<li><a class="link-menu" href="#home">Home</a></li>
-<li><a class="link-menu" href="#sobre">Sobre</a></li>
-<li><a class="link-menu" href="#ferramentas">Ferramentas</a></li>
-<li><a class="link-menu" href="#projetos-id">Projetos</a></li>
-<li><a class="link-menu" href="#fale-comigo">Fale comigo</a></li>
-</ul>
+<a href="#sobre">Sobre</a>
+<a href="#habilidades">Habilidades</a>
+<a href="#projetos">Projetos</a>
+<a href="#contato">Contato</a>
 </nav>
-<div class="meu-nome">
-<h1>Hoelito<span>Natividade</span></h1>
-<h2>Analista de TI <span>|</span> Redes, SQL, Python e Cibersegurança</h2>
-<h4>Uma pequena galeria dos meus principais projetos. <span>Eu projeto, codifico e estou sempre disposto a aprender</span></h4>
-<a href="https://www.linkedin.com/in/hoelito-natividade-126573268/" target="_blank"><button>LinkedIn</button></a>
-</div>
-</div>
-<section id="sobre">
-<img src="./Imagens/hoelito.lima.jpg" alt="Foto de Hoelito Lima">
-<div>
-<h2>Sobre mim</h2>
-<p>Sou Sargento do Exército e Analista de TI, formado em Análise e Desenvolvimento de Sistemas (ADS), com pós-graduação em Dados e Inteligência Artificial e pós-graduando em Cibersegurança. Atuo com redes, SQL e Python, e moro em Manaus, Amazonas.</p>
-<button>Entre em contato</button>
+</header>
+<main>
+<section class="hero" id="home">
+<img class="foto" src="./Imagens/hoelito.lima.jpg" alt="Foto de Hoelito Natividade de Lima">
+<p class="saudacao">Olá, eu sou</p>
+<h1>Hoelito Natividade de Lima</h1>
+<h2>Analista de TI</h2>
+<p class="resumo">Redes, SQL, Python e Cibersegurança — tecnologia com disciplina, segurança e foco em resultados, direto de Manaus-AM.</p>
+<div class="acoes">
+<a class="botao primario" href="https://www.linkedin.com/in/hoelito-natividade-126573268/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="botao" href="#projetos">Ver projetos</a>
 </div>
 </section>
-<section id="ferramentas">
-<div class="Ferramentas">
-<h2>Principais <span>Ferramentas</span></h2>
-<div class="imagens">
-<figure>
-<img src="./imagens/sql.png" alt="SQL">
-<figcaption>SQL</figcaption>
-</figure>
-<figure>
-<img src="./imagens/JAVA.png" alt="JAVA">
-<figcaption>JAVA</figcaption>
-</figure>
-<figure>
-<img src="./imagens/html5.png" alt="HTML">
-<figcaption>HTML</figcaption>
-</figure>
-<figure>
-<img src="./imagens/css.png" alt="CSS">
-<figcaption>CSS</figcaption>
-</figure>
-</div>
+<section class="secao" id="sobre">
+<h3><span>01.</span> Sobre mim</h3>
+<p>Sou Sargento do Exército e Analista de TI, formado em Análise e Desenvolvimento de Sistemas (ADS), com pós-graduação em Dados e Inteligência Artificial e pós-graduando em Cibersegurança. Atuo com redes, banco de dados SQL e desenvolvimento em Python, e moro em Manaus, Amazonas.</p>
+</section>
+<section class="secao" id="habilidades">
+<h3><span>02.</span> Habilidades</h3>
+<div class="grade-habilidades">
+<article class="habilidade"><h4>SQL</h4><p>Modelagem, consultas e administração de bancos de dados relacionais.</p></article>
+<article class="habilidade"><h4>Python</h4><p>Automação, sistemas desktop e lógica de programação aplicada.</p></article>
+<article class="habilidade"><h4>Redes</h4><p>Infraestrutura, suporte e administração de redes de computadores.</p></article>
+<article class="habilidade"><h4>Cibersegurança</h4><p>Boas práticas de segurança, proteção de dados e gestão de riscos.</p></article>
 </div>
 </section>
-<div class="projetos" id="projetos-id">
-<h2>Principais Projetos</h2>
-<div class="card-projetos">
-<div class="card">
-<img src="./imagens/sql.png" alt="imagem de SQL">
-<h5>Sistema de Estoque</h5>
-<p>Sistema de estoque em Python e SQL que impede a venda do mesmo item para dois clientes.</p>
-<a href="https://github.com/hoelito1404/sistema-estoque" target="_blank">Ver Projeto</a>
-</div>
-<div class="card">
-<img src="" alt="">
-<h5>Projeto Login</h5>
+<section class="secao" id="projetos">
+<h3><span>03.</span> Projetos</h3>
+<div class="grade-projetos">
+<article class="cartao">
+<p class="cartao-topo">Python · SQL</p>
+<h4>Sistema de Estoque</h4>
+<p>Sistema de estoque em Python e SQL que impede a venda do mesmo item para dois clientes ao mesmo tempo.</p>
+<a href="https://github.com/hoelito1404/sistema-estoque" target="_blank" rel="noopener">Ver no GitHub →</a>
+</article>
+<article class="cartao">
+<p class="cartao-topo">Python · CustomTkinter</p>
+<h4>Projeto Login</h4>
 <p>Sistema de login em Python com CustomTkinter, com validação de usuário e senha.</p>
-<a href="https://github.com/hoelito1404/projeto-login" target="_blank">Ver Projeto</a>
+<a href="https://github.com/hoelito1404/projeto-login" target="_blank" rel="noopener">Ver no GitHub →</a>
+</article>
 </div>
-</div>
-</div>
-<footer id="fale-comigo">
-<h5>Hoelito lima</h5>
-<p>Para mais informações</p>
-<div class="social">
-<a href="https://www.linkedin.com/in/hoelito-natividade-126573268/" target="_blank">
-<img src="./imagens/linkedin.png" alt="imagem de linkedin">
-</a>
-<a href="https://github.com/hoelito1404" target="_blank">
-<img src="./imagens/github.png" alt="imagem de github">
-</a>
-<a href="https://wa.me/5592991548580" target="_blank">
-<img src="./imagens/whatsapp.png" alt="imagem de whatsapp">
-</a>
-</div>
+</section>
+<section class="secao contato" id="contato">
+<h3><span>04.</span> Contato</h3>
+<p>Quer conversar sobre tecnologia, redes ou segurança? Me chame no LinkedIn.</p>
+<a class="botao primario" href="https://www.linkedin.com/in/hoelito-natividade-126573268/" target="_blank" rel="noopener">LinkedIn</a>
+</section>
+</main>
+<footer>
+<p>© 2026 Hoelito Natividade de Lima · Manaus, Amazonas, Brasil</p>
 </footer>
-</div>
 </body>
 </html>
